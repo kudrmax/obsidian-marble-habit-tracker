@@ -769,3 +769,5 @@ button.th-disclosure[aria-expanded="true"] .th-disclosure-icon { transform: rota
 
 .th-probe { display: none; }
 .th-habit-note .metadata-property.th-own-property, .th-habit-note .metadata-container.th-only-own { display: none; }
+/* With backlinks in the note Obsidian lays the editor out as a grid with a row per part; the habit block takes the text row and pushes the text below the backlinks. */
+.workspace-leaf-content.th-habit-note .markdown-source-view.mod-cm6 .cm-sizer.has-backlinks { display: block; }
